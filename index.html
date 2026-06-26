@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SECTION 1: LOCK SCREEN -->
+    <div id="lock-screen" class="screen">
+        <div class="lock-box">
+            <h2>🔒 SECRET SURPRISE</h2>
+            <p>Enter the Secret Passcode to Unlock</p>
+            <input type="password" id="passcode-input" placeholder="Hint: Birthday Year (e.g. 2015)">
+            <button onclick="checkPasscode()">Unlock Surprise ✨</button>
+            <p id="error-msg" class="error"></p>
+        </div>
+    </div>
+
+    <!-- SECTION 2: MAIN SURPRISE CONTENT -->
+    <div id="main-content" class="screen hidden">
+        <div class="container">
+            <h1 class="main-title">🎉 Happy Birthday, My Cute Bhanji! 🎂</h1>
+            <p class="sub-title">You are the sweetest part of our lives. Here are some beautiful memories:</p>
+
+            <!-- IMAGE GALLERY (Updated to .jpeg for your photos) -->
+            <div class="gallery">
+                <div class="card"><img src="images/pic1.jpeg" alt="Memory 1"></div>
+                <div class="card"><img src="images/pic2.jpeg" alt="Memory 2"></div>
+                <div class="card"><img src="images/pic3.jpeg" alt="Memory 3"></div>
+            </div>
+
+            <!-- INTERACTIVE CAKE -->
+            <div class="cake-section">
+                <p>👇 Click the cake to make a wish!</p>
+                <div id="cake" onclick="cutCake()">🎂</div>
+                <h2 id="wish-msg" class="hidden">✨ May all your dreams come true! ✨</h2>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
